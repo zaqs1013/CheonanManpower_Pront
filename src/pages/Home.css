@@ -1,0 +1,118 @@
+.home-container {
+  font-family: 'Pretendard', 'Noto Sans KR', sans-serif;
+  max-width: 1300px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/* ★ 핵심: 좌/우 둘 다 동일한 상단 기준선 + stretch */
+.E-layout {
+  display: flex;
+  gap: 20px;
+  align-items: stretch;   /* ← 두 컬럼 높이 강제 동일화 */
+}
+
+/* 왼쪽(메인+대표번호) 전체 */
+.left-area {
+  flex: 1.1;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+/* 오른쪽(구인자+구직자) 전체 */
+.right-area {
+  flex: 0.9;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* 박스 공통 */
+.card-box {
+  background: white;
+  padding: 22px;
+  border-radius: 18px;
+  box-shadow: 0 6px 16px rgba(0,0,0,0.06);
+}
+
+/* 인력 공급 카드 */
+.left-main-card {}
+
+/* 대표번호 박스 */
+.phone-box {
+  padding: 16px;
+  text-align: center;
+}
+
+.phone-box h4 {
+  font-size: 1.05rem;
+  font-weight: 800;
+}
+
+.phone-number {
+  margin-top: 5px;
+  font-size: 1.2rem;
+  font-weight: 900;
+  color: #e6194d;
+}
+
+/* 구인자 */
+.right-top {
+  background: #ff7b00;
+  color: white;
+  padding: 24px;
+  border-radius: 20px;
+}
+
+/* 구직자 */
+.right-bottom {
+  background: #1387ff;
+  color: white;
+  padding: 24px;
+  border-radius: 20px;
+}
+
+/* 버튼 */
+.btn-orange,
+.btn-orange-outline,
+.btn-blue {
+  width: 100%;
+  padding: 12px;
+  border-radius: 10px;
+  margin-top: 10px;
+  font-size: 0.95rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+/* 모바일 반응형 */
+@media (max-width: 900px) {
+  .E-layout {
+    flex-direction: column;
+  }
+}
+/* 직종 아이콘 가로 정렬 */
+.category-grid {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 14px;
+}
+
+/* 아이콘 + 텍스트 가로 배치 */
+.cat-item {
+  display: flex;
+  flex-direction: row; /* ← 세로 → 가로 */
+  align-items: center;
+  gap: 10px;           /* 아이콘-텍스트 간격 */
+}
+
+.cat-item img {
+  width: 48px;
+}
+
+.cat-item span {
+  font-size: 0.9rem;
+  font-weight: 700;
+}
