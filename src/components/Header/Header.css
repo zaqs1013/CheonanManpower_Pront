@@ -1,0 +1,51 @@
+.site-header {
+  background: white;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.header-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 16px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.header-left {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.logo {
+  font-size: 1.3rem;
+  font-weight: 800;
+}
+
+.header-phone {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: #d73535;
+  white-space: nowrap;
+}
+
+/* NAV */
+.nav ul {
+  display: flex;
+  gap: 24px;
+  list-style: none;
+}
+
+.nav ul li a {
+  font-weight: 600;
+  color: #333;
+  text-decoration: none;
+}
+
+.nav ul li a:hover {
+  color: #0d4eff;
+}

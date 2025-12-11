@@ -1,0 +1,47 @@
+.flow-cards {
+  display: flex;
+  justify-content: center;
+  gap: 32px;
+  margin-top: 70px;
+  flex-wrap: wrap;
+}
+
+.flow-card {
+  width: 300px;
+  background: white;
+  padding: 28px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.06);
+}
+
+.flow-card.company {
+  border-top: 4px solid #ff7b00;
+}
+
+.flow-card.worker {
+  border-top: 4px solid #1387ff;
+}
+
+.btn-secondary {
+  padding: 12px;
+  width: 100%;
+  background: #0d4eff;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.btn-secondary:hover {
+  background: #003de0;
+}
+
+.btn-secondary.blue {
+  background: #1387ff;
+}
+
+.btn-secondary.blue:hover {
+  background: #0a63d1;
+}
